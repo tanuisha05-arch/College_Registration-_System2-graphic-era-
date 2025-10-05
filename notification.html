@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Notifications</title>
+    <style>
+        body {
+            background-color: orange;
+            font-family: Arial, sans-serif;
+        }
+        .container {
+            width: 100%;
+            height: 200px; /* Set height for scrolling */
+            overflow: hidden; /* Hide scrollbar */
+            position: relative;
+            border: 2px solid white;
+            padding: 10px;
+        }
+        h3 {
+            text-align: center;
+            color: white;
+        }
+        .notification-box {
+            position: absolute;
+            width: 100%;
+            animation: scrollUp 10s linear infinite;
+        }
+        .notification {
+            background-color: #ffcc66;
+            margin: 10px 0;
+            padding: 8px;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+        @keyframes scrollUp {
+            0% { top: 100%; }
+            100% { top: -100%; }
+        }
+    </style>
+</head>
+<body>
+    <h3>Notifications</h3>
+    <div class="container">
+        <div class="notification-box">
+            <div class="notification">📢 First Notification: Exam form submission starts from March 5.</div>
+            <div class="notification">📢 Second Notification: College will remain closed on March 8 due to the festival.</div>
+            <div class="notification">📢 Third Notification: New syllabus for BCA has been uploaded on the portal.</div>
+            <div class="notification">📢 Fourth Notification: Internal assessment exams start from April 10.</div>
+            <div class="notification">📢 Fifth Notification: Workshop on AI and Data Science on April 15.</div>
+            <div class="notification">📢 Sixth Notification: Library will remain open till 8 PM during the exam season.</div>
+        </div>
+    </div>
+</body>
+</html>
